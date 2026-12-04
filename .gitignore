@@ -1,0 +1,67 @@
+# Dependencias
+/vendor/
+composer.lock
+
+# Variables de entorno
+.env
+.env.local
+.env.production
+
+# Logs
+/storage/logs/
+*.log
+
+# Cache
+/storage/cache/
+/storage/framework/
+
+# Sesiones
+/storage/sessions/
+
+# Uploads
+/storage/uploads/
+/public/uploads/
+
+# Archivos temporales
+*.tmp
+*.temp
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Base de datos
+*.sql
+*.sqlite
+database/backups/
+
+# Certificados y llaves
+*.key
+*.pem
+*.crt
+
+# Documentos de documentos (si los hay)
+documents/
+
+# Repos anidados / proyectos ajenos
+orca/
+
+# Node / Python
+node_modules/
+dist/
+__pycache__/
+*.pyc
+
+# Reglas personales locales
+AGENTS.local.md
+
+# Llaves y artefactos
+lg-tv/lg_tv_key.json
+composer.phar
